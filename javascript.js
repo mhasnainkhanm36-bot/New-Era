@@ -18,27 +18,82 @@ const FIREBASE_CONFIG = {
 };
 const USE_FIREBASE = !!FIREBASE_CONFIG.apiKey;
 
+
 /* =========================================================
    1. HERO SLIDESHOW IMAGES
    ========================================================= */
 const HERO_IMAGES = [
-  { src: "images/hero-1.jpg", fallback: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=85", caption: "Main Campus Building — GT Road, Hakimabad, Nowshera" },
-  { src: "images/hero-2.jpg", fallback: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=85", caption: "Morning Assembly & Character Building at New Era Courtyard" },
-  { src: "images/hero-3.jpg", fallback: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=85", caption: "Disciplined Classrooms & Modern Learning Environment" },
-  { src: "images/hero-4.jpg", fallback: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1600&q=85", caption: "Annual Sports & Co-Curricular Activities" },
+  {
+    src: "./images/hero-1.jpg",
+    fallback: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=85",
+    caption: "Main Campus Building — GT Road, Hakimabad, Nowshera"
+  },
+  {
+    src: "./images/hero-2.jpg",
+    fallback: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=85",
+    caption: "Morning Assembly & Character Building at New Era Courtyard"
+  },
+  {
+    src: "./images/hero-3.jpg",
+    fallback: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=85",
+    caption: "Disciplined Classrooms & Modern Learning Environment"
+  },
+  {
+    src: "./images/hero-4.jpg",
+    fallback: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1600&q=85",
+    caption: "Annual Sports & Co-Curricular Activities"
+  }
 ];
+
 const SLIDE_DURATION_MS = 5000;
 
+
 /* =========================================================
-   2. CAMPUS GALLERY (category: campus | assembly | classroom)
+   2. CAMPUS GALLERY
    ========================================================= */
 const GALLERY_ITEMS = [
-  { src: "images/hero-1.jpg", fallback: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80", category: "campus", tag: "Campus Architecture", title: "New Era Main Academic Block" },
-  { src: "images/hero-2.jpg", fallback: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80", category: "assembly", tag: "Morning Assembly", title: "Daily Dua & Student Discipline" },
-  { src: "images/principal.jpg", fallback: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80", category: "assembly", tag: "Leadership", title: "Principal Addressing Students" },
-  { src: "images/hero-3.jpg", fallback: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80", category: "classroom", tag: "Classroom", title: "Focused Classroom Learning" },
-  { src: "images/gallery-1.jpg", fallback: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=80", category: "campus", tag: "Campus", title: "School Campus View" },
-  { src: "images/gallery-2.jpg", fallback: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80", category: "classroom", tag: "Practicals", title: "Science & Computer Lab Sessions" }
+  {
+    src: "./images/hero-1.jpg",
+    fallback: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80",
+    category: "campus",
+    tag: "Campus Architecture",
+    title: "New Era Main Academic Block"
+  },
+  {
+    src: "./images/hero-2.jpg",
+    fallback: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80",
+    category: "assembly",
+    tag: "Morning Assembly",
+    title: "Daily Dua & Student Discipline"
+  },
+  {
+    src: "./images/principal.jpg",
+    fallback: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80",
+    category: "assembly",
+    tag: "Leadership",
+    title: "Principal Addressing Students"
+  },
+  {
+    src: "./images/hero-3.jpg",
+    fallback: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80",
+    category: "classroom",
+    tag: "Classroom",
+    title: "Focused Classroom Learning"
+  },
+  {
+    src: "./images/gallery-1.jpg",
+    fallback: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=80",
+    category: "campus",
+    tag: "Campus",
+    title: "School Campus View"
+  },
+  {
+    src: "./images/hero-4.jpg",
+    fallback: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80",
+    category: "campus",
+    tag: "Sports & Activities",
+    title: "Annual Sports & Co-Curricular Activities"
+  }
 ];
 
 /* =========================================================
