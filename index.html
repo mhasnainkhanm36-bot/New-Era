@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Era Education System | Hakimabad, Nowshera</title>
+  <meta name="description" content="New Era Education System - Playgroup to Matric High School on GT Road, near Galaxy Wedding Hall, Hakimabad, Nowshera, Pakistan." />
+  <meta property="og:title" content="New Era Education System | Hakimabad, Nowshera" />
+  <meta property="og:description" content="Playgroup to Matric on GT Road, Hakimabad, Nowshera." />
+  <meta property="og:image" content="images/logo.png" />
+  <meta name="theme-color" content="#0A2259" />
+  <link rel="icon" href="images/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>📍 <span data-bind="shortAddress">GT Rd, Near Galaxy Wedding Hall, Hakimabad, Nowshera</span></span>
+        <span class="divider">|</span>
+        <span>📞 <a class="phone-link" href="tel:0923635123">(0923) 635123</a></span>
+      </div>
+      <div class="top-bar-right">
+        <span class="badge-live" id="admissionBadge">● Admissions Open 2026–27</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="logo-ring">
+          <img src="images/logo.png" alt="New Era Education System Logo" class="school-logo-img" onerror="renderFallbackLogo(this.parentElement)" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">New Era</span>
+          <span class="brand-subtitle">EDUCATION SYSTEM • NOWSHERA</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#notices">Notices</a>
+        <a href="#" id="openResultNav">Results</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#" id="staffNavLink" class="staff-link">🔒 Staff Login</a>
+        <a href="#admission" id="navApply" class="btn btn-gold nav-cta">Apply Online</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-slides" id="heroSlides"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="hero-pill">
+            <span class="pill-dot"></span>
+            <span>BISE Mardan Affiliated • Playgroup to Matric</span>
+          </div>
+          <h1>
+            Your Era, <span class="text-gold">Your Dreams.</span><br />
+            Excellence in Education at Hakimabad.
+          </h1>
+          <p class="hero-desc">
+            Nurturing confident, disciplined, and high-achieving students in Nowshera through modern science &amp; computer labs, dedicated faculty, and strong moral values.
+          </p>
+          <div class="hero-actions">
+            <a href="#admission" class="btn btn-gold btn-lg" id="heroApplyBtn">Apply for Admission 2026–27</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Visit GT Road Campus</a>
+          </div>
+
+          <div class="hero-flow-bar">
+            <div class="flow-caption-box">
+              <span class="flow-tag">CAMPUS VIEW</span>
+              <span id="heroSlideCaption">Main Campus Building — Hakimabad, Nowshera</span>
+            </div>
+            <div class="flow-controls">
+              <button type="button" class="flow-arrow" id="prevSlideBtn" aria-label="Previous slide">‹</button>
+              <div class="flow-dots" id="heroDots"></div>
+              <button type="button" class="flow-arrow" id="nextSlideBtn" aria-label="Next slide">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="hero-crest-card">
+            <div class="hero-logo-large">
+              <img src="images/logo.png" alt="New Era Education System Crest" class="school-logo-img" onerror="renderFallbackLogo(this.parentElement)" />
+            </div>
+            <h3>New Era Education System</h3>
+            <p class="crest-motto">"YOUR ERA - YOUR DREAMS"</p>
+            <div class="crest-divider"></div>
+            <ul class="crest-highlights">
+              <li><strong>Location:</strong> GT Rd, Near Galaxy Wedding Hall</li>
+              <li><strong>Levels:</strong> Montessori, Primary, Middle &amp; High</li>
+              <li><strong>Groups:</strong> Matric Science &amp; Computer Science</li>
+            </ul>
+            <a href="#" class="btn btn-cyan btn-block wa-link" data-msg="Assalam-o-Alaikum! I want admission information for New Era Education System Nowshera." target="_blank" rel="noopener">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-progress-track">
+      <div class="hero-progress-fill" id="heroProgressFill"></div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat-item"><span class="stat-number">PG – 10th</span><span class="stat-label">Complete High School Wing</span></div>
+      <div class="stat-item"><span class="stat-number">BISE Mardan</span><span class="stat-label">Board Exam Focused Teaching</span></div>
+      <div class="stat-item"><span class="stat-number">Modern Labs</span><span class="stat-label">Physics, Chemistry, Bio &amp; IT</span></div>
+      <div class="stat-item"><span class="stat-number">Safe Campus</span><span class="stat-label">Prime GT Road Access</span></div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section bg-soft">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">WHY NEW ERA</span>
+        <h2>Why Parents Choose Us</h2>
+        <p>A safe, disciplined and result-oriented environment for your child.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><div class="why-icon">👨‍🏫</div><h4>Qualified Teachers</h4><p>Experienced, caring faculty for every subject and level.</p></div>
+        <div class="why-card"><div class="why-icon">🛡️</div><h4>Safe Environment</h4><p>Disciplined, secure campus with careful supervision.</p></div>
+        <div class="why-card"><div class="why-icon">📊</div><h4>Regular Progress Reports</h4><p>Weekly tests and monthly reports shared with parents.</p></div>
+        <div class="why-card"><div class="why-icon">💰</div><h4>Merit Scholarships</h4><p>Fee concessions for high-achieving and deserving students.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media">
+          <div class="principal-frame" id="principalFrame">
+            <img src="images/principal.jpg" alt="Principal Addressing Students at New Era Education System" onerror="handlePrincipalFallback(this)" />
+            <div class="principal-badge">
+              <div class="badge-row">
+                <div>
+                  <strong>Morning Assembly &amp; Leadership</strong>
+                  <span>Hakimabad Main Courtyard • GT Road, Nowshera</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="leadership-pillars">
+            <div class="pillar-item">
+              <span class="pillar-num">01</span>
+              <div><strong>Academic Excellence</strong><p>Concept-driven STEM &amp; board exam preparation from PG to Matric.</p></div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">02</span>
+              <div><strong>Character &amp; Discipline</strong><p>Daily morning assembly, moral grooming &amp; confident public speaking.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">ABOUT OUR INSTITUTION</span>
+          <h2>Shaping Disciplined Minds &amp; Bright Futures in Nowshera</h2>
+          <p>
+            Located conveniently on <strong>GT Road near Galaxy Wedding Hall, Hakimabad, Nowshera</strong>, New Era Education System is dedicated to delivering concept-based modern education rooted in Islamic values and character building.
+          </p>
+          <blockquote class="principal-quote">
+            "<span data-bind="principalQuote">Every child enters our gates with unique potential. Our mission is to provide the mentorship, discipline, and academic environment that turns their dreams into reality.</span>"
+            <footer>— Principal, New Era Education System</footer>
+          </blockquote>
+
+          <div class="facility-pills">
+            <div class="facility-box"><span class="f-icon">🔬</span><div><strong>Science Laboratories</strong><p>Equipped for Matric practicals</p></div></div>
+            <div class="facility-box"><span class="f-icon">💻</span><div><strong>Computer &amp; IT Lab</strong><p>Hands-on digital literacy</p></div></div>
+            <div class="facility-box"><span class="f-icon">☀️</span><div><strong>Solar-Powered Campus</strong><p>Uninterrupted learning environment</p></div></div>
+            <div class="facility-box"><span class="f-icon">🏆</span><div><strong>Weekly Test System</strong><p>Continuous board exam readiness</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Programs -->
+  <section id="academics" class="section bg-soft">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">ACADEMIC WINGS</span>
+        <h2>Structured Learning From Early Years to Matriculation</h2>
+        <p>Tailored curriculum designed to build strong foundations and achieve top positions in BISE Mardan.</p>
+      </div>
+
+      <div class="cards-3">
+        <div class="program-card">
+          <div class="program-top navy">
+            <div class="program-top-row">
+              <span class="program-grade">Playgroup – Grade 5</span>
+              <span class="program-icon">🎨</span>
+            </div>
+            <h3>Junior &amp; Primary Wing</h3>
+            <span class="program-meta">Ages 3.5 – 10 Years • Activity-Based</span>
+          </div>
+          <div class="program-body">
+            <p>Activity-based learning focusing on English communication, foundational mathematics, Nazra Quran, and creative confidence.</p>
+            <div class="subject-tags"><span>English</span><span>Mathematics</span><span>General Science</span><span>Nazra Quran</span></div>
+            <ul>
+              <li>✓ Caring Montessori-trained teachers</li>
+              <li>✓ Interactive wall charts &amp; visual aids</li>
+              <li>✓ Spoken English &amp; handwriting focus</li>
+            </ul>
+            <div class="program-footer"><span>Focus: Strong Foundations</span><a href="#admission" class="program-link">Admission Info →</a></div>
+          </div>
+        </div>
+
+        <div class="program-card featured">
+          <div class="program-top cyan">
+            <div class="program-top-row">
+              <span class="program-grade">Grade 6 – Grade 8</span>
+              <span class="program-icon">🔬</span>
+            </div>
+            <h3>Middle School Wing</h3>
+            <span class="program-meta">Ages 11 – 13 Years • Conceptual STEM</span>
+          </div>
+          <div class="program-body">
+            <p>Bridging primary concepts to analytical thinking in General Science, Mathematics, Computer Science, and Urdu/English literature.</p>
+            <div class="subject-tags"><span>Pre-Algebra</span><span>Computer Lab</span><span>General Science</span><span>Islamiyat</span></div>
+            <ul>
+              <li>✓ Pre-Matric conceptual strengthening</li>
+              <li>✓ Debates, quizzes &amp; science exhibitions</li>
+              <li>✓ Monthly parent-teacher progress reports</li>
+            </ul>
+            <div class="program-footer"><span>Focus: Analytical Thinking</span><a href="#admission" class="program-link">Admission Info →</a></div>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div class="program-top gold">
+            <div class="program-top-row">
+              <span class="program-grade">Grade 9 – Grade 10 (SSC)</span>
+              <span class="program-icon">🎓</span>
+            </div>
+            <h3>High School / Matric Wing</h3>
+            <span class="program-meta">BISE Mardan • Science &amp; Computer Streams</span>
+          </div>
+          <div class="program-body">
+            <p>Intensive board preparation under BISE Mardan syllabus with dedicated Science (Biology / Computer) streams and test series.</p>
+            <div class="subject-tags"><span>Physics</span><span>Chemistry</span><span>Biology / CS</span><span>Mathematics</span></div>
+            <ul>
+              <li>✓ Regular Physics, Chemistry &amp; Bio practicals</li>
+              <li>✓ Past-paper drills &amp; pre-board exams</li>
+              <li>✓ Career counseling for F.Sc &amp; ICS</li>
+            </ul>
+            <div class="program-footer"><span>Focus: Board Toppers</span><a href="#admission" class="program-link">Admission Info →</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="academic-extras">
+        <div class="extra-item"><span class="extra-icon">📝</span><div><strong>Weekly Test System</strong><p>Every Saturday assessment with SMS/report card updates to parents.</p></div></div>
+        <div class="extra-item"><span class="extra-icon">🕌</span><div><strong>Islamic &amp; Moral Grooming</strong><p>Daily morning assembly Dua, Quranic teachings &amp; character education.</p></div></div>
+        <div class="extra-item"><span class="extra-icon">🎤</span><div><strong>Speech &amp; Debate Club</strong><p>English &amp; Urdu public speaking competitions to build stage confidence.</p></div></div>
+        <div class="extra-item"><span class="extra-icon">🏅</span><div><strong>Merit Scholarships</strong><p>Fee concessions for high-achieving students &amp; deserving families.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notice Board + Hall of Fame -->
+  <section id="notices" class="section">
+    <div class="container">
+      <div class="dual-grid">
+        <div class="panel-card">
+          <div class="panel-header">
+            <div>
+              <span class="section-tag">LIVE UPDATES</span>
+              <h3>School Notice Board</h3>
+            </div>
+            <button type="button" class="btn btn-outline-navy btn-sm" id="openStaffBtn">Staff Portal</button>
+          </div>
+          <div class="notice-list" id="noticeList"></div>
+        </div>
+
+        <div class="panel-card navy-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-tag gold">HALL OF FAME</span>
+              <h3>BISE Mardan High Achievers</h3>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="openResultBtn">Search Roll No.</button>
+          </div>
+          <div class="toppers-list" id="topperList"></div>
+          <p class="panel-note">* Parents can check results online by clicking "Search Roll No." and entering the student's roll number.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section bg-soft">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">CAMPUS LIFE</span>
+        <h2>Inside New Era Education System</h2>
+        <p>A glimpse of our Hakimabad campus, morning assemblies, and active classrooms.</p>
+      </div>
+
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="campus">Campus Building</button>
+        <button class="filter-btn" data-filter="assembly">Morning Assembly</button>
+        <button class="filter-btn" data-filter="classroom">Classrooms</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Admission -->
+  <section id="admission" class="section">
+    <div class="container">
+      <div class="admission-wrapper">
+        <div class="admission-info">
+          <span class="section-tag gold" id="admissionTag">ADMISSIONS 2026–2027</span>
+          <h2>Apply Online in 2 Minutes</h2>
+          <p>Skip the queue at the school office. Submit your child's details online and our admission coordinator at Hakimabad Campus will contact you to schedule an entry assessment.</p>
+          <div class="steps-list">
+            <div class="step"><span class="step-num">1</span><div><strong>Submit Online Inquiry</strong><p>Fill out student &amp; parent contact details.</p></div></div>
+            <div class="step"><span class="step-num">2</span><div><strong>Campus Visit &amp; Assessment</strong><p>Meet our faculty on GT Road, Hakimabad.</p></div></div>
+            <div class="step"><span class="step-num">3</span><div><strong>Document Verification</strong><p>Submit B-Form, previous school SLC &amp; photos.</p></div></div>
+          </div>
+        </div>
+
+        <!-- Shown when admissions are CLOSED -->
+        <div class="admission-form admission-closed hidden" id="admissionClosed">
+          <h3>Admissions are currently closed</h3>
+          <p id="admissionClosedMsg"></p>
+          <a href="#" class="btn btn-navy btn-block wa-link" data-msg="Assalam-o-Alaikum! I want to ask about the next admission session at New Era Education System." target="_blank" rel="noopener">Ask the office on WhatsApp</a>
+        </div>
+
+        <form class="admission-form" id="admissionForm">
+          <h3>Student Admission Inquiry</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="studentName">Student Full Name *</label>
+              <input type="text" id="studentName" required placeholder="e.g. Ali Raza" />
+            </div>
+            <div class="form-group">
+              <label for="fatherName">Father's Name *</label>
+              <input type="text" id="fatherName" required placeholder="e.g. Tariq Mahmood" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="classApplying">Class Applying For *</label>
+              <select id="classApplying" required>
+                <option value="">Select Class...</option>
+                <option value="Playgroup / Nursery / Prep">Playgroup / Nursery / Prep</option>
+                <option value="Primary (Grade 1 - 5)">Primary (Grade 1 – 5)</option>
+                <option value="Middle (Grade 6 - 8)">Middle (Grade 6 – 8)</option>
+                <option value="9th Science (Biology)">9th Science (Biology)</option>
+                <option value="9th Science (Computer)">9th Science (Computer)</option>
+                <option value="10th Matric">10th Matric</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="parentPhone">Parent Mobile / WhatsApp *</label>
+              <input type="tel" id="parentPhone" required placeholder="03XX-XXXXXXX" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="prevSchool">Previous School &amp; Address</label>
+            <input type="text" id="prevSchool" placeholder="Optional: Previous school name or village/mohalla" />
+          </div>
+          <button type="submit" class="btn btn-navy btn-block btn-lg">Submit Admission Application</button>
+          <div id="admissionSuccess" class="form-alert hidden"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section bg-soft">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item"><button type="button" class="faq-q">What documents are needed for admission?</button><div class="faq-a">B-Form, previous school leaving certificate (SLC), passport-size photos and parent CNIC copy.</div></div>
+        <div class="faq-item"><button type="button" class="faq-q">What are the school timings?</button><div class="faq-a">School and office timing: <span data-bind="schoolTiming">Monday – Saturday: 8:00 AM to 2:00 PM</span>.</div></div>
+        <div class="faq-item"><button type="button" class="faq-q">How can I check my child's result?</button><div class="faq-a">Click "Search Roll No." in the Notices section or the Results link in the menu and enter the roll number.</div></div>
+        <div class="faq-item"><button type="button" class="faq-q">Do you offer scholarships?</button><div class="faq-a">Yes, merit-based fee concessions are available for high-achieving and deserving students.</div></div>
+        <div class="faq-item"><button type="button" class="faq-q">Which board does the school follow?</button><div class="faq-a">Matric classes follow the BISE Mardan syllabus.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-details">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2>Visit New Era Education System</h2>
+          <p>We welcome parents to visit our campus during school hours (<span data-bind="schoolTiming">Monday – Saturday: 8:00 AM to 2:00 PM</span>).</p>
+
+          <div class="contact-cards">
+            <div class="c-item"><span class="c-icon">📍</span><div><strong>Campus Address</strong><p data-bind="address">2345+W6W Galaxy Wedding Hall, New Era Education System, GT Rd, Hakimabad, Nowshera, Khyber Pakhtunkhwa, Pakistan</p></div></div>
+            <div class="c-item"><span class="c-icon">📞</span><div><strong>Landline &amp; Admission Office</strong><p><a class="phone-link" href="tel:0923635123">(0923) 635123</a></p></div></div>
+            <div class="c-item"><span class="c-icon">⏰</span><div><strong>School Timing</strong><p data-bind="schoolTiming">Monday – Saturday: 8:00 AM to 2:00 PM</p></div></div>
+          </div>
+          <a class="btn btn-navy directions-btn" href="https://www.google.com/maps/search/?api=1&query=New+Era+Education+System+Hakimabad+Nowshera" target="_blank" rel="noopener">Get Directions →</a>
+        </div>
+
+        <div class="map-box">
+          <iframe title="New Era Education System Hakimabad Nowshera Map" src="https://maps.google.com/maps?q=New%20Era%20Education%20System%20Hakimabad%20Nowshera&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="logo-ring">
+            <img src="images/logo.png" alt="New Era Education System Logo" class="school-logo-img" onerror="renderFallbackLogo(this.parentElement)" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-title text-white">New Era</span>
+            <span class="brand-subtitle text-cyan">EDUCATION SYSTEM</span>
+          </div>
+        </div>
+        <p class="footer-desc">Your Era — Your Dreams. Providing quality primary, middle, and high school education on GT Road, Hakimabad, Nowshera.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About &amp; Principal</a></li>
+          <li><a href="#academics">Academic Wings</a></li>
+          <li><a href="#notices">Notices &amp; Results</a></li>
+          <li><a href="#gallery">Campus Gallery</a></li>
+          <li><a href="#admission">Online Admission</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Campus Contact</h4>
+        <ul class="footer-links">
+          <li data-bind="shortAddress">GT Rd, Near Galaxy Wedding Hall, Hakimabad, Nowshera</li>
+          <li>Phone: <a class="phone-link" href="tel:0923635123">(0923) 635123</a></li>
+          <li>BISE Mardan Secondary School</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container"><span>© 2026 New Era Education System Hakimabad, Nowshera. All Rights Reserved.</span></div>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp-float wa-link" data-msg="Assalam-o-Alaikum! I visited New Era Education System website." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span>💬 WhatsApp Office</span>
+  </a>
+
+  <button type="button" class="back-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- ===================== MODALS ===================== -->
+
+  <!-- Result Search Modal -->
+  <div class="modal-backdrop hidden" id="resultModal">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Check Result by Roll No.</h3><button type="button" class="modal-close" data-close="resultModal" aria-label="Close">&times;</button></div>
+      <div class="modal-body">
+        <p class="modal-sub">Enter the student's roll number to view the result.</p>
+        <div class="search-bar">
+          <input type="text" id="rollInput" placeholder="e.g. 101" inputmode="numeric" />
+          <button type="button" class="btn btn-navy" id="searchRollBtn">Search</button>
+        </div>
+        <div id="resultOutput"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Staff Login / Admin Sign Up Modal -->
+  <div class="modal-backdrop hidden" id="authModal">
+    <div class="modal-box">
+      <div class="modal-head"><h3 id="authTitle">Staff Login</h3><button type="button" class="modal-close" data-close="authModal" aria-label="Close">&times;</button></div>
+      <div class="modal-body">
+        <div id="authBanner" class="form-alert warn hidden"></div>
+
+        <!-- Live mode: real Google sign-in (Gmail + its own password, handled by Google) -->
+        <div id="googleBox">
+          <p class="modal-sub" id="authIntro"></p>
+          <button type="button" class="btn btn-google btn-block btn-lg" id="googleBtn">
+            <span class="g-logo" aria-hidden="true">G</span>
+            <span id="googleBtnText">Continue with Google</span>
+          </button>
+          <p class="auth-note">You will choose your Gmail account in a Google window. The school website never sees your Gmail password.</p>
+        </div>
+
+        <!-- Demo mode only (no Firebase yet) -->
+        <form id="demoForm" class="hidden" autocomplete="off">
+          <p class="modal-sub">Demo mode has no real Google check. Enter a Gmail address to test the dashboard.</p>
+          <label for="demoEmail">Gmail address</label>
+          <input type="email" id="demoEmail" required placeholder="name@gmail.com" />
+          <div id="demoNameWrap" class="hidden">
+            <label for="demoName">Your name</label>
+            <input type="text" id="demoName" />
+          </div>
+          <div class="modal-actions"><button type="submit" class="btn btn-navy btn-block" id="demoBtn">Continue (demo)</button></div>
+        </form>
+
+        <div id="authMsg" class="form-alert hidden"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Staff Dashboard Modal -->
+  <div class="modal-backdrop hidden" id="dashModal">
+    <div class="modal-box wide">
+      <div class="modal-head">
+        <div>
+          <h3>Staff Dashboard</h3>
+          <small id="dashWho"></small>
+        </div>
+        <div class="head-actions">
+          <button type="button" class="btn btn-gold btn-sm" id="logoutBtn">Logout</button>
+          <button type="button" class="modal-close" data-close="dashModal" aria-label="Close">&times;</button>
+        </div>
+      </div>
+
+      <div class="dash-tabs" id="dashTabs">
+        <button type="button" class="active" data-tab="tabInfo">School Info &amp; Status</button>
+        <button type="button" data-tab="tabNotices">Notices</button>
+        <button type="button" data-tab="tabResults">Results</button>
+        <button type="button" data-tab="tabToppers">Hall of Fame</button>
+        <button type="button" data-tab="tabTeachers" class="admin-only hidden">Teachers</button>
+      </div>
+
+      <div class="modal-body dash-body">
+        <div id="dashBanner" class="form-alert warn hidden"></div>
+        <div id="dashMsg" class="form-alert dash-msg hidden"></div>
+
+        <!-- School info -->
+        <div class="dash-pane active" id="tabInfo">
+          <form id="infoForm">
+            <h4 class="dash-h">Admission status</h4>
+            <div class="dash-grid">
+              <div>
+                <label for="sStatus">Admissions are</label>
+                <select id="sStatus" data-skey="admissionStatus">
+                  <option value="open">Open</option>
+                  <option value="closed">Closed</option>
+                </select>
+              </div>
+              <div>
+                <label for="sSession">Session</label>
+                <input type="text" id="sSession" data-skey="session" placeholder="e.g. 2026–27" />
+              </div>
+            </div>
+            <label for="sAnnounce">Top-bar announcement (optional — replaces the automatic admission text)</label>
+            <input type="text" id="sAnnounce" data-skey="announcement" placeholder="e.g. School closed on Friday for Eid holidays" />
+            <label for="sClosedMsg">Message shown when admissions are closed</label>
+            <textarea id="sClosedMsg" data-skey="closedMessage"></textarea>
+
+            <h4 class="dash-h">Timing &amp; contact</h4>
+            <label for="sTiming">School / office timing</label>
+            <input type="text" id="sTiming" data-skey="schoolTiming" placeholder="e.g. Monday – Saturday: 8:00 AM to 2:00 PM" />
+            <div class="dash-grid">
+              <div>
+                <label for="sPhone">Phone / landline</label>
+                <input type="text" id="sPhone" data-skey="phone" />
+              </div>
+              <div>
+                <label for="sWhatsapp">WhatsApp number (e.g. 923001234567)</label>
+                <input type="text" id="sWhatsapp" data-skey="whatsapp" inputmode="numeric" />
+              </div>
+            </div>
+            <label for="sShortAddr">Short address (top bar &amp; footer)</label>
+            <input type="text" id="sShortAddr" data-skey="shortAddress" />
+            <label for="sAddress">Full address (contact section)</label>
+            <textarea id="sAddress" data-skey="address"></textarea>
+
+            <h4 class="dash-h">Principal's message</h4>
+            <textarea id="sQuote" data-skey="principalQuote"></textarea>
+
+            <div class="modal-actions"><button type="submit" class="btn btn-navy">Save changes</button></div>
+          </form>
+        </div>
+
+        <!-- Notices -->
+        <div class="dash-pane" id="tabNotices">
+          <form id="noticeForm">
+            <h4 class="dash-h">Post a notice</h4>
+            <div class="dash-grid">
+              <div>
+                <label for="nCat">Category</label>
+                <select id="nCat"><option>Admission</option><option>Exam</option><option>Event</option><option>Holiday</option><option>Result</option><option>General</option></select>
+              </div>
+              <div>
+                <label for="nDate">Date / label</label>
+                <input type="text" id="nDate" placeholder="e.g. 15 Dec 2026" />
+              </div>
+            </div>
+            <label for="nTitle">Title</label>
+            <input type="text" id="nTitle" required />
+            <label for="nText">Details</label>
+            <textarea id="nText" required></textarea>
+            <div class="modal-actions"><button type="submit" class="btn btn-navy">Post notice</button></div>
+          </form>
+          <h4 class="dash-h">Posted notices</h4>
+          <div id="dashNoticeList" class="dash-list"></div>
+        </div>
+
+        <!-- Results -->
+        <div class="dash-pane" id="tabResults">
+          <form id="resultForm">
+            <h4 class="dash-h">Add or update one result</h4>
+            <div class="dash-grid">
+              <div><label for="rRoll">Roll No. *</label><input type="text" id="rRoll" required /></div>
+              <div><label for="rName">Student name *</label><input type="text" id="rName" required /></div>
+              <div><label for="rFather">Father's name</label><input type="text" id="rFather" /></div>
+              <div><label for="rClass">Class / group *</label><input type="text" id="rClass" required placeholder="e.g. 10th Science" /></div>
+              <div><label for="rExam">Exam *</label><input type="text" id="rExam" required placeholder="e.g. SSC Part-II Annual" /></div>
+              <div><label for="rPosition">Position (optional)</label><input type="text" id="rPosition" placeholder="e.g. 1st in School" /></div>
+              <div><label for="rObtained">Marks obtained *</label><input type="number" id="rObtained" required min="0" step="any" /></div>
+              <div><label for="rTotal">Total marks *</label><input type="number" id="rTotal" required min="1" step="any" /></div>
+            </div>
+            <div class="modal-actions"><button type="submit" class="btn btn-navy">Save result</button></div>
+          </form>
+
+          <form id="csvForm">
+            <h4 class="dash-h">Add many results at once</h4>
+            <p class="modal-sub">One student per line: <code>roll,name,father,class,exam,obtained,total,position</code> (position is optional).</p>
+            <textarea id="rCsv" placeholder="104,Ali Raza,Tariq Mahmood,10th Science,SSC Part-II Annual,980,1100,"></textarea>
+            <div class="modal-actions"><button type="submit" class="btn btn-outline-navy">Import lines</button></div>
+          </form>
+
+          <h4 class="dash-h">Saved results <span class="count-pill" id="resultCount"></span></h4>
+          <input type="text" id="resultFilter" placeholder="Filter by roll no. or name…" />
+          <div id="dashResultList" class="dash-list"></div>
+        </div>
+
+        <!-- Hall of Fame -->
+        <div class="dash-pane" id="tabToppers">
+          <form id="topperForm">
+            <h4 class="dash-h">Add a high achiever</h4>
+            <div class="dash-grid">
+              <div><label for="tRank">Rank *</label><input type="text" id="tRank" required placeholder="e.g. 1st" /></div>
+              <div><label for="tMarks">Marks *</label><input type="text" id="tMarks" required placeholder="e.g. 1048 / 1100" /></div>
+            </div>
+            <label for="tName">Student name *</label>
+            <input type="text" id="tName" required />
+            <label for="tInfo">Details</label>
+            <input type="text" id="tInfo" placeholder="e.g. SSC Part-II (Science Group) • Roll #101" />
+            <div class="modal-actions"><button type="submit" class="btn btn-navy">Add to Hall of Fame</button></div>
+          </form>
+          <h4 class="dash-h">Current list</h4>
+          <div id="dashTopperList" class="dash-list"></div>
+        </div>
+
+        <!-- Teachers (admin only) -->
+        <div class="dash-pane" id="tabTeachers">
+          <form id="teacherForm">
+            <h4 class="dash-h">Add a teacher</h4>
+            <div class="dash-grid">
+              <div><label for="tcName">Teacher name *</label><input type="text" id="tcName" required /></div>
+              <div><label for="tcSubject">Subject / role</label><input type="text" id="tcSubject" placeholder="e.g. Physics" /></div>
+              <div><label for="tcEmail">Teacher's Gmail address *</label><input type="email" id="tcEmail" required placeholder="name@gmail.com" /></div>
+            </div>
+            <div class="modal-actions"><button type="submit" class="btn btn-navy">Add teacher</button></div>
+          </form>
+
+          <div id="credBox" class="cred-box hidden">
+            <h4 class="dash-h">Message for the teacher</h4>
+            <p class="modal-sub">Send this to the teacher. They sign in with their own Gmail and Google password; you never see it.</p>
+            <textarea id="credText" readonly></textarea>
+            <div class="modal-actions">
+              <button type="button" class="btn btn-navy btn-sm" id="copyCredBtn">Copy</button>
+              <button type="button" class="btn btn-cyan btn-sm" id="shareCredBtn">Send on WhatsApp</button>
+              <button type="button" class="btn btn-outline-navy btn-sm" id="hideCredBtn">Done</button>
+            </div>
+          </div>
+
+          <h4 class="dash-h">Teachers <span class="count-pill" id="teacherCount"></span></h4>
+          <div id="dashTeacherList" class="dash-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase (used only when you fill FIREBASE_CONFIG in javascript.js) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="javascript.js"></script>
+</body>
+</html>
